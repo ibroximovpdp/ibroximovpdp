@@ -4,7 +4,7 @@ PDP University talabasi. Telegram botlar, veb-ilovalar va sunâ€™iy intellekt boâ
 
 *PDP University student in Tashkent. I build Telegram bots, web apps and interactive AI lessons in Uzbek.*
 
-**Sayt va CV / Website and CV:** [cv.abdumalikmac.workers.dev](https://cv.abdumalikmac.workers.dev)
+**Sayt va CV / Website and CV:** [abdumalik.vitora.uz](https://abdumalik.vitora.uz)
 
 ## Loyihalar
 
